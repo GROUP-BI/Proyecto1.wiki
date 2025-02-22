@@ -13,7 +13,7 @@ El desarrollo de este proyecto se realizó de manera colaborativa, asignando rol
 
 ---
 
-### 1.2. Líder de Datos - PONGAN SU NOMBRE
+### 1.2. Líder de Datos - Juan Cediel
 - **Responsabilidades:**  
   - Gestión y perfilamiento del conjunto de datos, garantizando su integridad, unicidad y validez.  
   - Implementación del proceso de limpieza y transformación de los textos, asegurando que los datos estuvieran preparados para los modelos de aprendizaje automático.  
@@ -22,7 +22,7 @@ El desarrollo de este proyecto se realizó de manera colaborativa, asignando rol
 
 ---
 
-### 1.3. Líder de Analítica - PONGAN SU NOMBRE
+### 1.3. Líder de Analítica - Franklin Fernandez
 - **Responsabilidades:**  
   - Supervisión del proceso de construcción y evaluación del modelo de aprendizaje automático, asegurando la correcta implementación.
   - Validación de los resultados obtenidos y comparación de las métricas de desempeño para seleccionar el mejor modelo.  
