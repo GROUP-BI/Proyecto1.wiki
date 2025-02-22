@@ -1,0 +1,18 @@
+# 📰 Detección de Noticias Falsas en Política
+
+Este proyecto busca aplicar técnicas de analítica de textos para identificar noticias falsas en el ámbito político, utilizando modelos de aprendizaje automático.
+
+---
+
+## 📚 Índice
+
+1. [Introducción](./Introduccion.md)  
+2. [Documentación del Proceso de Aprendizaje Automático](./Documentacion_Proceso.md)  
+3. [Entendimiento y Preparación de los Datos](./Entendimiento_Datos.md)  
+4. [Modelado y Evaluación](./Modelado_Evaluacion.md)  
+5. [Resultados](./Resultados.md)  
+6. [Trabajo en Equipo](./Trabajo_Equipo.md)  
+7. [Código Fuente](./Codigo_Fuente.md)  
+8. [Predicciones CSV](./Predicciones_CSV.md)  
+9. [Video Explicativo](./Video_Explicativo.md)  
+10. [Referencias](./Referencias.md)
