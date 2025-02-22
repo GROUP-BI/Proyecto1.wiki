@@ -51,7 +51,7 @@ Tras comparar los resultados de los tres modelos, se seleccionó el modelo que o
 
 ---
 
-## ✅ Conclusiones
+## Conclusiones
 
 - La implementación de tres algoritmos distintos permitió evaluar diversas técnicas de clasificación, garantizando una selección fundamentada del modelo final.  
 - El proceso de ajuste y validación cruzada aseguró que los modelos no presentaran sobreajuste, garantizando su capacidad de generalización a nuevos datos.  
