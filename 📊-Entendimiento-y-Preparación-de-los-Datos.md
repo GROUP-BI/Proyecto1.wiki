@@ -145,7 +145,3 @@ Guardar el dataset final, que ha sido limpiado y transformado, para su uso en et
 
 ---
 
-## Resumen
-
-Cada paso de la limpieza y preparación de datos se ha implementado para asegurar que el conjunto de datos sea lo más limpio y libre de ruido posible. La transformación del texto mediante limpieza, tokenización, eliminación de stopwords y stemming ha reducido la variabilidad morfológica y ha permitido obtener una representación más compacta y significativa del contenido textual. Además, la ingeniería de características (por ejemplo, la longitud del contenido) y la conversión han limpiado el dataset, facilitando tanto el análisis exploratorio como el entrenamiento de los modelos implementados despues.
-
