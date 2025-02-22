@@ -9,7 +9,7 @@ Este proyecto busca aplicar técnicas de analítica de textos para identificar n
 1. [Introducción](./📖-Introduccion)  
 2. [Documentación del Proceso de Aprendizaje Automático](./🧠-Documentación-del-Proceso-de-Aprendizaje-Automático)  
 3. [Entendimiento y Preparación de los Datos](./📊-Entendimiento-y-Preparación-de-los-Datos)  
-4. [Modelado y Evaluación](./Modelado_Evaluacion.md)  
+4. [Modelado y Evaluación](.//🤖-Modelado-y-Evaluación)  
 5. [Resultados](./Resultados.md)  
 6. [Trabajo en Equipo](./Trabajo_Equipo.md)  
 7. [Código Fuente](./Codigo_Fuente.md)  
