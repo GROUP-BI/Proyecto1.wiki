@@ -1,6 +1,6 @@
 # 📚 Índice
 
-- [🏠 Inicio](./wiki)
+- [🏠 Inicio](./)
 - **Secciones Principales**
   - [📖 Introducción](./📖-Introduccion.md)
   - [🧠 Documentación del Proceso de Aprendizaje Automático](./🧠-Documentación-del-Proceso-de-Aprendizaje-Automático.md)
