@@ -12,5 +12,5 @@ Este proyecto busca aplicar técnicas de analítica de textos para identificar n
 4. [Modelado y Evaluación](.//🤖-Modelado-y-Evaluación)  
 5. [Resultados](./📈-Resultados) 
 6. [Trabajo en Equipo](./🤝-Trabajo-en-Equipo)  
-9. [Video Explicativo](./🎥-Video-Explicativo)  
-10. [Referencias](./Referencias.md)
+7. [Video Explicativo](./🎥-Video-Explicativo)  
+8. [Referencias](./📚-Referencias)
