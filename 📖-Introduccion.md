@@ -1,5 +1,3 @@
-# 📖 Introducción
-
 ## Contexto del Problema  
 La difusión de noticias falsas en el ámbito político, tanto a nivel nacional como internacional, representa una amenaza significativa para la gobernabilidad y la estabilidad global. A nivel interno, este fenómeno puede generar polarización, manipular la opinión pública y debilitar la confianza en las instituciones democráticas, lo cual puede afectar los procesos electorales y justificar la implementación de medidas impopulares. A nivel internacional, las noticias falsas pueden provocar tensiones diplomáticas y ser utilizadas como herramientas de desestabilización por parte de gobiernos o grupos específicos.
 
