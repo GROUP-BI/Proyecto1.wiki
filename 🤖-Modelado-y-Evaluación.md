@@ -10,11 +10,17 @@ Los modelos fueron seleccionados considerando su capacidad para procesar datos t
 - **Modelo 1:** (por completar cuando terminemos)  ACA PONGAN EL NOMBRE Y SU NOMBRE
   - Justificación: (por completar cuando terminemos)  
 
-- **Modelo 2:** (por completar cuando terminemos)  
-  - Justificación: (por completar cuando terminemos)  
+- **Modelo 2: K-Nearest Neighbors (KNN)**  
+  - Justificación: Este modelo es altamente relevante para la detección de noticias falsas debido a su capacidad para identificar similitudes textuales mediante el análisis de la proximidad entre vectores de características. Al evaluar una noticia en función de sus vecinos más cercanos dentro del espacio vectorial, KNN permite clasificarla como verdadera o falsa basándose en patrones lingüísticos previamente identificados. Este enfoque resulta especialmente útil para detectar estructuras textuales y terminología comunes en contenidos de desinformación. Además, su simplicidad y eficiencia lo convierten en una opción adecuada ya que la interpretabilidad y la rapidez en la clasificación son fundamentales, garantizando resultados precisos incluso con conjuntos de datos de tamaño moderado.
 
-- **Modelo 3:** (por completar cuando terminemos)  
-  - Justificación: (por completar cuando terminemos)  
+- **Modelo 3: Decision Tree** 
+  - Justificación: Es relevante debido a su capacidad para ofrecer decisiones claras y comprensibles basadas en características específicas del texto, como la presencia de determinadas palabras clave o la longitud del contenido. Su estructura jerárquica permite visualizar el proceso de clasificación, lo que facilita la interpretación de los resultados y fortalece la confianza del usuario final. Además, este modelo es eficiente y rápido, lo que lo convierte en una opción óptima para procesar grandes volúmenes de noticias en tiempo real. La posibilidad de identificar las variables más influyentes en la clasificación también contribuye a mejorar la transparencia y explicabilidad de los resultados, aspectos importantes en el contexto de la detección de desinformación.
+
+- **Modelo 4: Random Forest** 
+  - Justificación: El modelo ha sido seleccionado debido a su capacidad para ofrecer una mayor precisión y robustez en la clasificación de noticias falsas mediante la combinación de múltiples árboles de decisión. Al generar un conjunto de árboles que votan para determinar la clase final, este modelo reduce significativamente el riesgo de sobreajuste, mejorando así su capacidad de generalización a nuevos datos. Su eficacia para manejar conjuntos de datos de gran tamaño y su capacidad para capturar relaciones complejas entre las características del texto lo convierten en una opción ideal para garantizar resultados fiables y consistentes. Además, la capacidad de este modelo para identificar las características más relevantes del texto permite comprender mejor los patrones lingüísticos asociados a la desinformación, facilitando así su detección y mitigación.
+
+- **Modelo 5: Naive Bayes** 
+  - Justificación: El modelo es particularmente adecuado para este proyecto debido a su eficiencia y rapidez en la clasificación de texto basada en probabilidades. Este modelo calcula la probabilidad de que una noticia pertenezca a una categoría específica considerando la frecuencia y distribución de las palabras presentes en el texto. Su simplicidad y bajo costo computacional lo convierten en una opción ideal para procesar grandes volúmenes de datos en tiempo real, lo que resulta crucial para detectar y detener la propagación de noticias falsas en plataformas digitales. Además, su capacidad para manejar datos de texto con alta dimensionalidad garantiza un rendimiento eficiente y preciso, incluso en escenarios donde el vocabulario es amplio y diverso.
 
 
 Cada modelo fue entrenado utilizando el conjunto de datos preprocesado y dividido en conjuntos de entrenamiento y prueba, garantizando una evaluación objetiva de su desempeño.
@@ -38,24 +44,38 @@ La evaluación del desempeño de los modelos se realizó utilizando métricas es
 
 Los resultados obtenidos para cada modelo fueron los siguientes:  
 
-- **Modelo 1:** (por completar cuando terminemos)  
-- **Modelo 2:** (por completar cuando terminemos)  
-- **Modelo 3:** (por completar cuando terminemos)  
+- **Modelo 1: K-Nearest Neighbors (KNN)**  
+  - **Accuracy:** 0.7473  
+  - **Precision:** 0.76  
+  - **Recall:** 0.83  
+  - **F1-Score:** 0.7921  
+  - **ROC_AUC:** 0.7873  
+
+- **Modelo 2: Decision Tree**  
+  - **Accuracy:** 0.8398  
+  - **Precision:** 0.79  
+  - **Recall:** 0.99  
+  - **F1-Score:** 0.8775  
+  - **ROC_AUC:** 0.8364  
+
+- **Modelo 3: Random Forest**  
+  - **Accuracy:** 0.9162  
+  - **Precision:** 0.90  
+  - **Recall:** 0.96  
+  - **F1-Score:** 0.9299  
+  - **ROC_AUC:** 0.9611  
+
+- **Modelo 4: Naive Bayes**  
+  - **Accuracy:** 0.8476  
+  - **Precision:** 0.81  
+  - **Recall:** 0.97  
+  - **F1-Score:** 0.8804  
+  - **ROC_AUC:** 0.9154  
 
 ---
 
 ## 4. Selección del Mejor Modelo
 
-Tras comparar los resultados de los tres modelos, se seleccionó el modelo que obtuvo el mayor valor de F1-Score, demostrando un equilibrio adecuado entre precisión y sensibilidad. La capacidad de este modelo para capturar patrones complejos y manejar datos textuales de manera eficiente lo convierte en la opción más adecuada para este proyecto.
-
-*(por completar cuando terminemos)*
+Tras comparar los resultados de los cinco modelos evaluados, se seleccionó Random Forest como el modelo más adecuado para este proyecto. Este modelo obtuvo el mayor valor de F1-Score de 0.9299, demostrando un equilibrio óptimo entre precisión y sensibilidad. La capacidad de Random Forest para capturar patrones complejos mediante la combinación de múltiples árboles de decisión, así como su robustez frente al sobreajuste, lo convierten en la opción ideal para la detección de noticias falsas. Además, su alto valor de ROC_AUC: 0.9611 evidencia una excelente capacidad de discriminación, asegurando un rendimiento fiable tanto para detectar noticias falsas como para evitar falsos positivos. En conjunto, se selecciona debido a su rendimiento sobresaliente en términos de precisión, recall, así como por su capacidad para manejar grandes volúmenes de datos textuales de manera eficiente y precisa, alineándose así con los objetivos del proyecto de garantizar la detección temprana y precisa de desinformación.
 
 ---
-
-## Conclusiones
-
-- La implementación de tres algoritmos distintos permitió evaluar diversas técnicas de clasificación, garantizando una selección fundamentada del modelo final.  
-- El proceso de ajuste y validación cruzada aseguró que los modelos no presentaran sobreajuste, garantizando su capacidad de generalización a nuevos datos.  
-- El modelo seleccionado ofrece un desempeño robusto y confiable para la detección de noticias falsas, cumpliendo con los criterios de éxito establecidos para este proyecto.
-
-*(por completar cuando terminemos)*
