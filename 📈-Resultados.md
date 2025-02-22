@@ -33,7 +33,7 @@ Como parte de los entregables del proyecto, se generó un archivo en formato CSV
 
 ---
 
-## ✅ Conclusiones
+## Conclusiones
 
 - Los resultados obtenidos demuestran la eficacia del modelo seleccionado para identificar noticias falsas en el ámbito político, cumpliendo con los criterios de éxito establecidos para este proyecto.  
 - El análisis de palabras clave proporciona información valiosa para comprender los patrones lingüísticos utilizados en las noticias falsas, facilitando su detección y mitigación.  
