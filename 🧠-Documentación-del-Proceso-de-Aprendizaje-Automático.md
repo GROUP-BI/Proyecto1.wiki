@@ -22,6 +22,10 @@ El proyecto aborda la necesidad de identificar noticias falsas en el ámbito pol
 ### 1.4. Beneficiarios  
 El principal beneficiario de esta solución es cualquier organización o entidad gubernamental interesada en detectar y mitigar la difusión de noticias falsas en el ámbito político. La herramienta desarrollada permitirá identificar patrones de desinformación y tomar acciones para contrarrestar sus efectos.
 
+### 1.4. Canvas
+
+[Click acá para verlo 😀](https://github.com/user-attachments/files/18926249/Informe_Proyecto_FAKE_NEWS.pdf)
+
 ---
 
 ## 2. Impacto y Enfoque Analítico
