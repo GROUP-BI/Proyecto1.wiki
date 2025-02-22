@@ -2,8 +2,8 @@
 
 - [🏠 Inicio](./)
 - **Secciones Principales**
-  - [📖 Introducción](./📖-Introduccion.md)
-  - [🧠 Documentación del Proceso de Aprendizaje Automático](./🧠-Documentación-del-Proceso-de-Aprendizaje-Automático.md)
+  - [📖 Introducción](./📖-Introduccion)
+  - [🧠 Documentación del Proceso de Aprendizaje Automático](./🧠-Documentación-del-Proceso-de-Aprendizaje-Automático)
   - [📊 Entendimiento y Preparación de los Datos](./📊-Entendimiento-y-Preparación-de-los-Datos.md)
   - [🤖 Modelado y Evaluación](./🤖-Modelado-y-Evaluación.md)
   - [📈 Resultados](./📈-Resultados.md)
