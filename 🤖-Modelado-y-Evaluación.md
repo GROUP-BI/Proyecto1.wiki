@@ -1,4 +1,4 @@
-Esta sección presenta el proceso de construcción, ajuste y evaluación de los modelos de aprendizaje automático desarrollados para detectar noticias falsas en el ámbito político. Se implementaron tres algoritmos distintos, asignando a cada integrante del equipo la responsabilidad de desarrollar y documentar uno de ellos. El objetivo principal fue seleccionar el modelo con el mejor desempeño, considerando tanto la precisión en la clasificación como la capacidad de generalización.
+Esta sección presenta el proceso de construcción, ajuste y evaluación de los modelos de aprendizaje automático desarrollados para detectar noticias falsas en el ámbito político. Se implementaron cinco algoritmos distintos con el objetivo de abarcar un panorama más amplio al igual que poder observar con mayor profundidad sus diferencias. El objetivo principal fue seleccionar el modelo con el mejor desempeño, considerando tanto la precisión en la clasificación como la capacidad de generalización.
 
 ---
 
@@ -15,6 +15,7 @@ Los modelos fueron seleccionados considerando su capacidad para procesar datos t
 
 - **Modelo 3:** (por completar cuando terminemos)  
   - Justificación: (por completar cuando terminemos)  
+
 
 Cada modelo fue entrenado utilizando el conjunto de datos preprocesado y dividido en conjuntos de entrenamiento y prueba, garantizando una evaluación objetiva de su desempeño.
 
