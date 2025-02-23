@@ -3,4 +3,4 @@ Como parte de los entregables del proyecto, se elaboró un video explicativo en 
 ---
 **Link**
 
-ALGO
+https://drive.google.com/file/d/17Qah9zqbCXT8bX9ExfhZEet1C3AufC3q/view?usp=sharing
