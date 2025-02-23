@@ -44,7 +44,7 @@ La evaluación del desempeño de los modelos se realizó utilizando métricas es
 
 Los resultados obtenidos para cada modelo fueron los siguientes:  
 
-- **Modelo 0: Regression Logistica**  
+- **Modelo 0: Regresion Logistica**  
   - **Accuracy:** 0.8945  
   - **Precision:** 0.8982 
   - **Recall:** 0.8945
