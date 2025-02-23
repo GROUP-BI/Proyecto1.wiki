@@ -7,8 +7,8 @@ Esta sección presenta el proceso de construcción, ajuste y evaluación de los 
 ### 1.1. Algoritmos Seleccionados  
 Los modelos fueron seleccionados considerando su capacidad para procesar datos textuales y su eficacia en tareas de clasificación binaria. Los algoritmos implementados fueron los siguientes:  
 
-- **Modelo 1:** Regresionjn Logistica Juan Jose Cediel
-  - Justificación: (por completar cuando terminemos)  
+- **Modelo 1:** **Regresion Logistica Juan Jose Cediel**
+  - Justificación: El modelo de regresión logística se seleccionó porque es especialmente eficaz para problemas de clasificación binaria, como la detección de noticias falsas, y se adapta muy bien a datos de alta dimensionalidad y dispersos, típicos tras la vectorización de textos. Su interpretabilidad permite comprender la influencia de cada variable en la predicción, facilitando la toma de decisiones y la identificación de posibles mejoras en el modelo. Además, es un método eficiente desde el punto de vista computacional, lo que resulta ventajoso en escenarios con grandes volúmenes de datos, y los resultados obtenidos (altas métricas en precisión, recall y AUC) confirmaron su idoneidad para distinguir entre noticias reales y falsas.
 
 - **Modelo 2: K-Nearest Neighbors (KNN)**   Franklin fernandez y Mateo Chilito
   - Justificación: Este modelo es altamente relevante para la detección de noticias falsas debido a su capacidad para identificar similitudes textuales mediante el análisis de la proximidad entre vectores de características. Al evaluar una noticia en función de sus vecinos más cercanos dentro del espacio vectorial, KNN permite clasificarla como verdadera o falsa basándose en patrones lingüísticos previamente identificados. Este enfoque resulta especialmente útil para detectar estructuras textuales y terminología comunes en contenidos de desinformación. Además, su simplicidad y eficiencia lo convierten en una opción adecuada ya que la interpretabilidad y la rapidez en la clasificación son fundamentales, garantizando resultados precisos incluso con conjuntos de datos de tamaño moderado.
@@ -43,6 +43,14 @@ La evaluación del desempeño de los modelos se realizó utilizando métricas es
 - **F1-Score:** Promedio armónico entre la precisión y el recall, utilizado como métrica principal para seleccionar el mejor modelo.  
 
 Los resultados obtenidos para cada modelo fueron los siguientes:  
+
+- **Modelo 0: Regression Logistica**  
+  - **Accuracy:** 0.8945  
+  - **Precision:** 0.8982 
+  - **Recall:** 0.8945
+  - **F1-Score:** 0.8931 
+  - **ROC_AUC:** 0.9528
+
 
 - **Modelo 1: K-Nearest Neighbors (KNN)**  
   - **Accuracy:** 0.7473  
