@@ -4,7 +4,7 @@ Este proyecto busca aplicar técnicas de analítica de textos para identificar n
 
 ---
 
-## 📚 Índice
+## 📚 Índice Etapa 1
 
 1. [Introducción](./📖-Introduccion)  
 2. [Documentación del Proceso de Aprendizaje Automático](./🧠-Documentación-del-Proceso-de-Aprendizaje-Automático)  
@@ -14,3 +14,6 @@ Este proyecto busca aplicar técnicas de analítica de textos para identificar n
 6. [Trabajo en Equipo](./🤝-Trabajo-en-Equipo)  
 7. [Video Explicativo](./🎥-Video-Explicativo)  
 8. [Referencias](./📚-Referencias)
+
+## 📚 Índice Etapa 2
+
