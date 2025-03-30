@@ -1,4 +1,4 @@
-# Sección 1. Proceso de Automatización y API
+# Proceso de Automatización y API
 
 ## Automatización del Proceso
 
