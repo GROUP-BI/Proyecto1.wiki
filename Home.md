@@ -17,5 +17,7 @@ Este proyecto busca aplicar técnicas de analítica de textos para identificar n
 
 ## 📚 Índice Etapa 2
 1. [Proceso de Automatización del Modelo y API](./Proceso-de-Automatización-del-Modelo-y-API)  
+2. [Desarrollo de la aplicación](./Proceso-de-Automatización-del-Modelo-y-API)  
+
 
 
