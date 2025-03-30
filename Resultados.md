@@ -1,4 +1,4 @@
-## Sección 3. Resultados
+## Resultados
 
 ### Demostración en video
 
