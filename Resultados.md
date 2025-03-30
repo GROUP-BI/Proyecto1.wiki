@@ -10,7 +10,7 @@ En el siguiente video (duración: máximo 5 minutos), se muestra la interacción
 - El uso del historial de análisis.
 - Una explicación breve del proceso de reentrenamiento del modelo.
 
-> ⚠️ **Enlace al video:** [Adjuntar aquí el enlace a YouTube o a la plataforma de almacenamiento usada, como Google Drive o OneDrive].
+> ⚠️ **Enlace al video:** https://drive.google.com/file/d/1SEoghfjPx_e3KBkPqeMcZQnLtfi7umRz/view?usp=sharing.
 
 ---
 
