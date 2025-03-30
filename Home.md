@@ -16,6 +16,6 @@ Este proyecto busca aplicar técnicas de analítica de textos para identificar n
 8. [Referencias](./📚-Referencias)
 
 ## 📚 Índice Etapa 2
-1. [Proceso de Automatización del Modelo y API](./🤖-Proceso de Automatización del Modelo y API)  
+1. [Proceso de Automatización del Modelo y API](./Proceso-de-Automatización-del-Modelo-y-API)  
 
 
